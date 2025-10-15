@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/login-digikala/static/css/main.ccc56f03.css",
-    "main.js": "/login-digikala/static/js/main.c422aa59.js",
+    "main.js": "/login-digikala/static/js/main.5eea1b60.js",
     "static/media/IRANSansXFaNum-Light.ttf": "/login-digikala/static/media/IRANSansXFaNum-Light.f2aa2cd370edc44f6fc5.ttf",
     "static/media/IRANSansXFaNum-Bold.ttf": "/login-digikala/static/media/IRANSansXFaNum-Bold.4adfe834f02b51af874f.ttf",
     "index.html": "/login-digikala/index.html",
     "main.ccc56f03.css.map": "/login-digikala/static/css/main.ccc56f03.css.map",
-    "main.c422aa59.js.map": "/login-digikala/static/js/main.c422aa59.js.map"
+    "main.5eea1b60.js.map": "/login-digikala/static/js/main.5eea1b60.js.map"
   },
   "entrypoints": [
     "static/css/main.ccc56f03.css",
-    "static/js/main.c422aa59.js"
+    "static/js/main.5eea1b60.js"
   ]
 }
